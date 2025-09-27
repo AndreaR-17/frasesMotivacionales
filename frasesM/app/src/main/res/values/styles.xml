@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Estilo para el texto de la cita -->
+    <style name="QuoteTextStyle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/quoteTextColor</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+
+    <!-- Botón principal (opcional para aplicar manualmente) -->
+    <style name="PrimaryButtonStyle" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primaryColor</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <!-- Botón secundario/acento (opcional) -->
+    <style name="AccentButtonStyle" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/accentColor</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+</resources>

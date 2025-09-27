@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Frases Motivacionales</string>
+    <string name="fetch_button_text">Nueva frase</string>
+    <string name="share_button_text">Compartir</string>
+    <string name="color_button_text">Color fondo</string>
+    <string name="switch_spanish">Frases en español</string>
+    <string name="loading_text">Cargando...</string>
+    <string name="error_generic">Ocurrió un error. Intenta de nuevo.</string>
+    <string name="error_network">Error de red. Verifica tu conexión.</string>
+    <string name="error_parse">Error al interpretar la respuesta.</string>
+    <string name="placeholder_quote">Presiona "Nueva frase" para comenzar.</string>
+    <string name="placeholder_quote_es">Activa el interruptor y pulsa "Nueva frase" para ver citas en español.</string>
+    <string name="by_author">— %1$s</string>
+</resources>

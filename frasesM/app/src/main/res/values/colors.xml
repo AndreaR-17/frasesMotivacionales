@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta personalizada -->
+    <color name="primaryColor">#4F46E5</color>
+    <color name="primaryColorDark">#3730A3</color>
+    <color name="secondaryColor">#0EA5E9</color>
+    <color name="accentColor">#F59E0B</color>
+    <color name="errorColor">#DC2626</color>
+
+    <!-- Fondos rotatorios -->
+    <color name="bg1">#FFF8F1</color>
+    <color name="bg2">#F0F9FF</color>
+    <color name="bg3">#F5F3FF</color>
+    <color name="bg4">#FDF2F8</color>
+    <color name="bg5">#ECFDF5</color>
+
+    <color name="quoteTextColor">#1F2937</color>
+</resources>
